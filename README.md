@@ -13,3 +13,8 @@ vLLM과 LangGraph를 활용한 실시간 주식 분석 에이전트
 
 ## Demo
 
+
+https://github.com/user-attachments/assets/9cb3c388-9438-4ac8-83a6-db4d4601f8ab
+
+
+
